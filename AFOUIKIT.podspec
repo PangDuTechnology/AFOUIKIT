@@ -50,6 +50,11 @@ Pod::Spec.new do |s|
       viewController.source_files = 'AFOUIKIT/viewController/*.{h,m}' 
       viewController.public_header_files = 'AFOUIKIT/viewController/*.h' 
   end
+  
+  s.subspec 'uiimage' do |uiimage|
+      uiimage.source_files = 'AFOUIKIT/uiimage/*.{h,m}'
+      uiimage.public_header_files = 'AFOUIKIT/uiimage/*.h'
+  end
 
   # ――― Resources ―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
   # ――― Project Linking ―――――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
