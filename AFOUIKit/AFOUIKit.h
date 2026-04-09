@@ -20,6 +20,7 @@ FOUNDATION_EXPORT const unsigned char AFOUIKitVersionString[];
 #import <AFOUIKit/AFOTabBarController.h>
 #import <AFOUIKit/AFONavigationController.h>
 /************************************/
+#import <AFOUIKit/UIImage+AFOMemorySafe.h>
 #import <AFOUIKit/AFOWindow.h>
 #import <AFOUIKit/AFOCollectionView.h>
 #import <AFOUIKit/AFOCollectionViewLayout.h>
