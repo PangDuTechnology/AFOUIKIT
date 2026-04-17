@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		14F4248C2F87920C00FFEE78 /* UIImage+AFOMemorySafe.h in Headers */ = {isa = PBXBuildFile; fileRef = 14F4248A2F87920C00FFEE78 /* UIImage+AFOMemorySafe.h */; };
+		14F4248D2F87920C00FFEE78 /* UIImage+AFOMemorySafe.m in Sources */ = {isa = PBXBuildFile; fileRef = 14F4248B2F87920C00FFEE78 /* UIImage+AFOMemorySafe.m */; };
 		240BABC51FE127BF00D58435 /* AFOUIKit.h in Headers */ = {isa = PBXBuildFile; fileRef = 240BABC31FE127BF00D58435 /* AFOUIKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		2483571823291FC70044BEC3 /* AFOViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 2483570C23291FC60044BEC3 /* AFOViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		2483571A23291FC70044BEC3 /* AFOViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2483570E23291FC60044BEC3 /* AFOViewController.m */; };
@@ -37,6 +39,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		14F4248A2F87920C00FFEE78 /* UIImage+AFOMemorySafe.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIImage+AFOMemorySafe.h"; sourceTree = "<group>"; };
+		14F4248B2F87920C00FFEE78 /* UIImage+AFOMemorySafe.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIImage+AFOMemorySafe.m"; sourceTree = "<group>"; };
 		240BABC01FE127BF00D58435 /* AFOUIKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AFOUIKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		240BABC31FE127BF00D58435 /* AFOUIKit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AFOUIKit.h; sourceTree = "<group>"; };
 		2483570C23291FC60044BEC3 /* AFOViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AFOViewController.h; path = AFOUIKit/viewController/AFOViewController.h; sourceTree = SOURCE_ROOT; };
@@ -66,6 +70,16 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		14F424852F8791C600FFEE78 /* UIImage */ = {
+			isa = PBXGroup;
+			children = (
+				14F4248A2F87920C00FFEE78 /* UIImage+AFOMemorySafe.h */,
+				14F4248B2F87920C00FFEE78 /* UIImage+AFOMemorySafe.m */,
+			);
+			name = UIImage;
+			path = AFOUIKIT/UIImage;
+			sourceTree = SOURCE_ROOT;
+		};
 		240BABB61FE127BF00D58435 = {
 			isa = PBXGroup;
 			children = (
@@ -87,6 +101,7 @@
 			isa = PBXGroup;
 			children = (
 				240BABC31FE127BF00D58435 /* AFOUIKit.h */,
+				14F424852F8791C600FFEE78 /* UIImage */,
 				723FD08F235DEFDE008AE42D /* collectionView */,
 				723FD08E235DEF44008AE42D /* navigationController */,
 				723FD08D235DEEFD008AE42D /* tabBarController */,
@@ -167,6 +182,7 @@
 				2483571823291FC70044BEC3 /* AFOViewController.h in Headers */,
 				723FD09D235DF09A008AE42D /* AFOCollectionView.h in Headers */,
 				723FD0A2235DF0B0008AE42D /* AFOWindow.h in Headers */,
+				14F4248C2F87920C00FFEE78 /* UIImage+AFOMemorySafe.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -243,6 +259,7 @@
 				723FD0A3235DF0B0008AE42D /* AFOWindow.m in Sources */,
 				723FD096235DF083008AE42D /* AFONavigationController.m in Sources */,
 				723FD093235DF073008AE42D /* AFOTabBarController.m in Sources */,
+				14F4248D2F87920C00FFEE78 /* UIImage+AFOMemorySafe.m in Sources */,
 				723FD09C235DF09A008AE42D /* AFOCollectionViewLayout.m in Sources */,
 				DB30B48423439EFF0076594E /* UIViewController+CurrentController.m in Sources */,
 				2483571A23291FC70044BEC3 /* AFOViewController.m in Sources */,
