@@ -2,7 +2,7 @@ Pod::Spec.new do |s|
 
   # ―――  Spec Metadata  ―――――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
   s.name         = "AFOUIKIT"
-  s.version      = "0.1.0"
+  s.version      = "0.1.1"
   s.summary      = "This library is for extending UIKit libraries."
 
   # This description is used to generate tags and improve search results.
@@ -10,7 +10,7 @@ Pod::Spec.new do |s|
   s.homepage     = "https://github.com/PangDuTechnology/AFOUIKIT.git"
   
   # ―――  Spec License  ――――――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
-  s.license      = "MIT"
+  s.license      = { :type => "MIT", :file => "LICENSE" }
  
   # ――― Author Metadata  ――――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
   s.author             = { "PangDu" => "xian312117@gmail.com" }
